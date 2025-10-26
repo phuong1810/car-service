@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website đang xây dựng | WordPress Hosting</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="https://alert-disk-usage.vdrs.net/css/style.css">
+    <link rel="stylesheet" type="text/css" href="https://alert-disk-usage.vdrs.net/css/theme.css">
+	<link rel="shortcut icon" href="https://alert-disk-usage.vdrs.net/images/favicon.ico">
+</head>
+<body>
+    <div class="form-body">
+        <div class="row">
+            <div class="img-holder">
+                <div class="info-holder">
+                    <img src="https://alert-disk-usage.vdrs.net/images/trai-nghiem-wordpress.png" alt="">
+                </div>
+            </div>
+            <div class="form-holder">
+                <div class="form-content">
+                    <div class="form-items">
+                        <h3>Chào mừng!<br />Bạn đã ghé thăm website</h3><br />
+						<p><b style="font-weight: 700;">Nếu bạn là khách ghé thăm website:</b> Bạn vui lòng quay lại sau.</p>
+                        <p><b style="font-weight: 700;">Nếu bạn là chủ website:</b> Bạn có thể tham khảo thêm các tài liệu sau đây để hoàn thiện website:</p>
+						<ul>
+						<li style="color: #fff;"><a href ="https://wiki.matbao.net/kb/huong-dan-truy-cap-vao-control-panel-tren-trang-quan-ly-dich-vu-khach-hang-phien-ban-2019/#3-dich-vu-wordpress-hosting" style="color: #fff;" target="_blank">Hướng dẫn đăng nhập quản trị WordPress Hosting.</a></li>
+						<li style="color: #fff;"><a href ="https://wiki.matbao.net/kb/huong-dan-quan-tri-hosting-co-ban-tren-plesk-panel/" style="color: #fff;" target="_blank">Hướng dẫn quản trị WordPress Hosting cơ bản.</a></li>
+						<li style="color: #fff;"><a href ="https://wiki.matbao.net/kb/huong-dan-su-dung-wordpress-tu-a-toi-z/" style="color: #fff;" target="_blank">Hướng dẫn sử dụng WordPress từ A tới Z.</a></li>
+						<li style="color: #fff;"><a href ="https://wiki.matbao.net/kb/huong-dan-su-dung-thu-vien-giao-dien-wordpress-duoc-tich-hop-theo-wordpress-hosting/" style="color: #fff;" target="_blank">Hướng dẫn sử dụng thư viện giao diện WordPress cao cấp.</a></li>
+						<li style="color: #fff;"><a href ="https://wiki.matbao.net/kb/huong-dan-upload-website-wordpress-tu-may-tinh-len-plesk-hosting/" style="color: #fff;" target="_blank">Hướng dẫn di chuyển dữ liệu website WordPress lên Hosting.</a></li>
+						<li style="color: #fff;"><a href ="https://wiki.matbao.net/chuyen-muc/cloud-hosting/wordpress-hosting/" style="color: #fff;" target="_blank">Xem thêm tài liệu về WordPress.</a></li>
+						</ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

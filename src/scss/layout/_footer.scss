@@ -1,0 +1,202 @@
+@charset 'UTF-8';
+#footer {
+  background-color: #000;
+  color: #fff;
+  padding-bottom: 40px;
+}
+#logo-footer {
+  text-align: center;
+  margin-bottom: 16px;
+  margin-top: 70px;
+  @include SP {
+    margin-top: 16px;
+  }
+  a {
+    display: inline-block;
+  }
+}
+.ttl-footer {
+  font-size: 16px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  @include SP {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ffffff2e;
+    padding-bottom: 10px;
+    position: relative;
+    &:after {
+      background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="15.556" height="15.556" viewBox="0 0 15.556 15.556"><path id="Path_8347" data-name="Path_8347" d="M0,0H10V10" transform="translate(7.071 0.707) rotate(45)" fill="none" stroke="%23fff" stroke-width="2"/></svg>');
+      background-repeat: no-repeat;
+      background-position: right center;
+      width: 16px;
+      height: 16px;
+      content: '';
+      right: 0;
+      top: 10px;
+      position: absolute;
+      transform: rotate(90deg);
+      transition: 0.3s;
+    }
+    &.active {
+      &:after {
+      transform: rotate(-90deg);
+      }
+    }
+  }
+}
+.ul-footer {
+  padding-left: 7px;
+  li {
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 5px;
+    position: relative;
+    padding-left: 15px;
+    &::before {
+      position: absolute;
+      top: 8px;
+      left: 0;
+      width: 7px;
+      height: 7px;
+      content: '';
+      background-color: #fff;
+      border-radius: 50%;
+    }
+    a {
+      color: #FFFEFE;
+      @include HOVER {
+        color: $color_yellow;
+        opacity: 1;
+      }
+    }
+  }
+}
+.box-footer {
+  @include flexbox();
+  @include flex-wrap(wrap);
+  @include justify-content(space-between);
+  position: relative;
+  max-width: 969px;
+  padding-top: 130px;
+  @include SP {
+    padding-top: 65px;
+  }
+  @include SP {
+    padding-bottom: 9px;
+  }
+  &-left {
+    width: 100%;
+    border-top: 1px solid #ABA9A9;
+    margin-top: 32px;
+    padding-top: 32px;
+
+    @include SP {
+      max-width: inherit;
+      border-right: none;
+      padding-right: 0;
+    }
+    h2, h3, h4, h5 {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+    ul {
+      padding-left: 18px;
+      margin-top: 16px;
+      color: #6F6F6F;
+      li {
+        font-size: 14px;
+        line-height: 24px;
+        margin-bottom: 5px;
+        list-style: disc;
+      }
+    }
+  }
+  &-right {
+    width: 100%;
+    @include flexbox();
+    @include flex-wrap(wrap);
+    @include justify-content(space-between);
+    @include max-screen(992px) {
+      padding-left: 40px;
+    }
+    @include SP {
+      width: 100%;
+      padding-left: 0;
+      .cont-footer {
+        width: 100%;
+      }
+    }
+  }
+}
+.copyright {
+  align-items: center;
+  justify-content: space-between;
+  color: #6F6F6F;
+  margin-top: 20px;
+}
+.txt-copyright {
+  color: #6F6F6F;
+  @include font(12,15,"",500);
+}
+.js-accordion {
+  @include SP {
+    display: none;
+  }
+}
+.social {
+  @include flexbox();
+  li {
+    &:not(:last-child) {
+      margin-right: 16px;
+    }
+  }
+}
+.top-footer {
+  background: url($img_url + "img/bg-footer.png") no-repeat top right;
+  background-size: contain;
+}
+.top-footer-box {
+  max-width: 969px;
+  color: #fff;
+  padding-top: 187px;
+  @include SP {
+    padding-top: 93px;
+  }
+  .ttl {
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    @include SP {
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+  }
+  form {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 494px;
+    input, button {
+      height: 68px;
+      border-radius: 8px;
+      -webkit-appearance: none;
+      appearance: none;
+      border: none;
+      @include SP {
+        height: 48px;
+      }
+    }
+    input {
+      background-color: #fff;
+      width: calc(100% - 90px);
+      padding: 0 15px;
+    }
+    button {
+      width: 78px;
+      background-color: $color_yellow;
+      color: #212121;
+    }
+  }
+}
